@@ -1,0 +1,81 @@
+@font-face {
+    font-family: "Pacifico-Regular.ttf";
+    src: url(fonts/Pacifico-Regular.ttf);
+}
+
+@font-face {
+    font-family: "SairaStencil-VariableFont_wdth\,wght.ttf";
+    src: url(fonts/SairaStencil-VariableFont_wdth\,wght.ttf);
+}
+
+body {
+    background-color: rgb(226, 215, 194);
+}
+
+h1 {
+    font-family: "SairaStencil-VariableFont_wdth\,wght.ttf";
+    text-align: center;
+    color: rgb(65, 61, 61);
+    font-weight: 800;
+    font-style: italic;
+    word-spacing: 6px;
+
+}
+.div{
+    background-color:rgb(134, 132, 132);
+    height: 160px;
+    width: 1600px;
+    text-align: center;
+}
+p{
+    color: antiquewhite;
+    text-align: center;
+}
+.img1{
+      height: 100px;
+      width: 700px;
+}
+.div1{
+    text-align: right;
+}
+nav{
+    text-align: justify;
+}
+nav>a{
+     color: rgb(65, 61, 61);
+     font-size: larger; 
+    
+}
+.href:hover{
+    color:brown;
+}
+.para{
+     font-family: "Pacifico-Regular.ttf";
+     font-weight: 500;
+      color: rgb(65, 61, 61);
+      line-height: 27px;
+     
+}
+#heading{
+       font-family: "SairaStencil-VariableFont_wdth\,wght.ttf";
+    color: rgb(65, 61, 61);
+    font-weight: 800;
+    font-style: italic
+}
+p>span::first-letter{
+    font-size: 40px;
+
+}
+img{
+    height: 400px;
+    width: 600px;
+}
+button{
+    background-color: blue;
+    color: white;
+
+}
+.btn:hover{
+background-color: black;
+
+}
